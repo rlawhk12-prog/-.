@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>5학년 과학 - 우리 몸의 뼈와 근육 탐구실습실</title>
+    <style>
+        :root {
+            --primary-color: #ffb300;
+            --secondary-color: #4caf50;
+            --bg-color: #fafafa;
+            --text-color: #2c3e50;
+        }
+        body {
+            font-family: 'Malgun Gothic', '맑은 고딕', sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.7;
+        }
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            background: white;
+            padding: 35px;
+            border-radius: 24px;
+            box-shadow: 0 8px 24px rgba(0,0,0,0.05);
+            border: 3px solid var(--primary-color);
+        }
+        header {
+            text-align: center;
+            border-bottom: 3px dashed var(--primary-color);
+            padding-bottom: 25px;
+            margin-bottom: 35px;
+        }
+        h1 {
+            color: #ff6f00;
+            font-size: 2.4rem;
+            margin: 10px 0;
+        }
+        .subtitle {
+            font-size: 1.1rem;
+            font-weight: bold;
+            color: #7f8c8d;
+        }
+        .intro-p {
+            font-size: 1.1rem;
+            background: #fff8e1;
+            padding: 12px;
+            border-radius: 10px;
+            display: inline-block;
+        }
+        .grid-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+        }
+        @media (max-width: 768px) {
+            .grid-container { grid-template-columns: 1fr; }
+        }
+        .section-box {
+            background: #fff;
+            border: 2px solid #e0e0e0;
+            border-radius: 18px;
+            padding: 25px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.02);
+        }
+        .section-box.bone { border-top: 8px solid #2196f3; }
+        .section-box.muscle { border-top: 8px solid #e91e63; }
+        
+        h2 {
+            margin-top: 0;
+            font-size: 1.4rem;
+            padding-bottom: 12px;
+            border-bottom: 2px solid #f1f2f6;
+        }
+        .bone h2 { color: #1e88e5; }
+        .muscle h2 { color: #d81b60; }
+
+        .hint-card {
+            background: #f8f9fa;
+            border-left: 4px solid #7f8c8d;
+            padding: 15px;
+            margin-bottom: 18px;
+            border-radius: 4px;
+        }
+        .bone .hint-card { border-left-color: #2196f3; background-color: #f4fafd; }
+        .muscle .hint-card { border-left-color: #e91e63; background-color: #fff5f8; }
+
+        .think-box {
+            background: #fff9db;
+            border: 1px dashed #fab005;
+            padding: 8px 12px;
+            margin-top: 8px;
+            font-size: 0.95rem;
+            border-radius: 6px;
+            color: #665c00;
+        }
+        
+        .summary-box {
+            grid-column: 1 / -1;
+            background: #f1f9f5;
+            border: 2px solid var(--secondary-color);
+            border-radius: 18px;
+            padding: 25px;
+            margin-top: 20px;
+        }
+        .summary-box h2 { color: #2e7d32; border-bottom: 2px solid #a5d6a7; }
+        
+        ul { padding-left: 20px; margin: 8px 0; }
+        li { margin-bottom: 12px; }
+        
+        .footer-text {
+            text-align: center;
+            margin-top: 40px;
+            font-size: 1.2rem;
+            font-weight: bold;
+            color: #2c3e50;
+            background: #ffe082;
+            padding: 20px;
+            border-radius: 15px;
+            box-shadow: inset 0 2px 4px rgba(0,0,0,0.05);
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <div class="subtitle">초등 5학년 과학 | 단원 4. 우리 몸의 구조와 기능</div>
+        <h1>🔍 스스로 찾아내는 뼈와 근육의 비밀 🔍</h1>
+        <p class="intro-p">아래의 <strong>힌트 설명</strong>을 정독하고, 내 몸 속 뼈와 근육이 어떻게 생겼을지 상상하며 <strong>실험관찰 58~59쪽</strong>을 채워보세요!</p>
+    </header>
+
+    <div class="grid-container">
+        <div class="section-box bone">
+            <h2>💀 1. 우리 몸의 뼈 관찰하기 (58쪽)</h2>
+            <p>우리 몸의 각 부위별 뼈는 저마다 중요한 임무에 딱 맞는 생김새를 가지고 있습니다. 어떤 단어가 어울릴지 생각해봐요!</p>
+            
+            <div class="hint-card">
+                <strong>[머리뼈 힌트]</strong><br>
+                말랑말랑하고 소중한 우리의 '뇌'를 사방에서 빈틈없이 감싸주어야 합니다. 마치 머리에 뒤집어쓰는 헬멧이나 단단한 바가지, 혹은 동글동글한 공을 닮지 않았나요?
+                <div class="think-box">🤔 실험관찰 빈칸에 들어갈 알맞은 <strong>'모양'</strong>을 써보세요.</div>
+            </div>
+            
+            <div class="hint-card">
+                <strong>[팔뼈 힌트]</strong><br>
+                물건을 멀리서 집거나 팔을 쭉 뻗으려면 기둥처럼 길쭉한 지지대가 필요해요. 부러지지 않게 곧게 뻗은 막대기나 원통의 모습을 관찰해 보세요.
+                <div class="think-box">🤔 어떤 <strong>'모양'</strong>이라고 표현하면 좋을까요?</div>
+            </div>
+            
+            <div class="hint-card">
+                <strong>[갈비뼈 힌트]</strong><br>
+                가슴 안쪽에 있는 심장과 폐는 숨을 쉴 때마다 커졌다 작아졌다 해요. 이 중요한 기관들을 가두어 안전하게 보호하기 위해, 여러 개의 뼈가 활처럼 휘어져서 가슴 전체를 둥글게 둘러싸고 있습니다. 마치 카나리아가 사는 새장 같기도 하죠?
+                <div class="think-box">🤔 뼈들이 어떻게 휘어져서 이어져 있는지 문장으로 멋지게 표현해 보세요.</div>
+            </div>
+            
+            <div class="hint-card">
+                <strong>[척추뼈 힌트]</strong><br>
+                만약 등뼈가 하나의 긴 통뼈였다면 우리는 허리를 숙여 인사할 수도, 몸을 비틀 수도 없었을 거예요. 우리 몸의 중심 기둥인 이 뼈는 블록을 차곡차곡 쌓아 올린 것처럼 생겼답니다.
+                <div class="think-box">🤔 교과서의 설명을 읽어보고, <strong>'어떤 뼈 여러 개가 어떻게 이어져 있는지'</strong> 찾아보세요.</div>
+            </div>
+            
+            <div class="hint-card">
+                <strong>[다리뼈 힌트]</strong><br>
+                다리뼈는 우리의 무거운 온몸을 지탱하고 서서 걸어 다녀야 하는 엄청난 임무를 맡고 있어요. 그래서 팔뼈와 비교했을 때 확실한 차이점이 있습니다. 길이는 어떨지, 두께는 어떨지 모형을 잘 살펴보세요.
+                <div class="think-box">🤔 팔뼈보다 더 (짧고 / 길고) 중에서 무엇이 맞을지 골라보세요!</div>
+            </div>
+        </div>
+
+        <div class="section-box muscle">
+            <h2>💪 2. 우리 몸의 근육 관찰하기 (59쪽)</h2>
+            <p>뼈를 덮고 있는 고마운 근육들은 어떤 특징을 가지고 있을까요? 힌트를 읽고 추리해 봅시다.</p>
+            
+            <div class="hint-card">
+                <strong>[근육의 특징 힌트]</strong><br>
+                <ul>
+                    <li>우리 몸의 근육은 한 가지 종류만 있는 것이 아닙니다. 얼굴 근육, 가슴 근육, 허벅지 근육을 보면 각각의 눈에 보이는 겉모습과 부피나 부피의 크기가 전부 제각각 다릅니다.</li>
+                    <li>근육은 뼈에 대롱대롱 그냥 매달려 있을 수 없어요. 근육의 양쪽 끝을 보면 하얗고 질긴 끈 같은 부분(힘줄)이 있어서, 이것이 우리 몸의 단단한 '이것'에 단단히 고정되어 있답니다.</li>
+                </ul>
+                <div class="think-box">🤔 첫 번째 상자 안의 빈칸 두 곳과, 두 번째 상자 안의 빈칸에 들어갈 단어를 유추해 보세요.</div>
+            </div>
+
+            <div class="hint-card">
+                <strong>[부위별 근육 모양 힌트]</strong><br>
+                <ul>
+                    <li><strong>얼굴:</strong> 웃고, 울고, 찡그리는 섬세한 표정을 지어야 해서 얇은 근육들이 줄줄이 얽혀있어요.</li>
+                    <li><strong>팔:</strong> 알통을 만들 때처럼 가운데는 볼록 솟아오르고 양끝은 가늘어지는 고구마나 럭비공 모양을 하고 있어요.</li>
+                    <li><strong>배:</strong> 내장 기관들이 밖으로 튀어나오지 않게 넓고 납작한 판처럼 감싸고 있답니다.</li>
+                </ul>
+                <div class="think-box">🤔 실험관찰 오른쪽 인체 그림의 흰색 부분에 연필로 살살 색칠하며, 이 부분이 근육과 무엇을 연결하는지 생각해봐요.</div>
+            </div>
+        </div>
+
+        <div class="summary-box">
+            <h2>🎯 3. 뼈와 근육이 하는 일 (59쪽 아래)</h2>
+            <p>만약 우리 몸에 뼈나 근육 중 하나라도 없다면 어떤 일이 일어날지 상상하며 빈칸을 고민해 보세요.</p>
+            
+            <table width="100%" border="0" cellpadding="15" style="background: white; border-radius: 12px;">
+                <tr style="border-bottom: 1px solid #edf2f7;">
+                    <td width="20%" style="font-weight: bold; color: #1e88e5; text-align: center; background: #e3f2fd; border-radius: 12px 0 0 0; font-size: 1.2rem;">🦴 뼈가<br>하는 일</td>
+                    <td>
+                        <ul>
+                            <li>만약 뼈가 없다면 우리는 흐물흐물한 오징어처럼 쓰러질 거예요. 뼈는 우리 몸의 전체적인 <strong>[     ]</strong>을 잡아줍니다.</li>
+                            <li>텐트의 폴대처럼 우리 몸이 무너지지 않도록 꼿꼿하게 <strong>[     ]</strong>해 주는 역할을 합니다.</li>
+                            <li>외부에서 충격이 와도 머리속의 뇌나 가슴속의 심장이 다치지 않도록 단단한 성벽처럼 내부 기관을 <strong>[     ]</strong>해 줍니다.</li>
+                        </ul>
+                    </td>
+                </tr>
+                <tr>
+                    <td style="font-weight: bold; color: #d81b60; text-align: center; background: #fce4ec; border-radius: 0 0 0 12px; font-size: 1.2rem;">💪 근육이<br>하는 일</td>
+                    <td>
+                        <ul>
+                            <li>뼈는 스스로 움직일 수 없어요! 고무줄처럼 늘어났다 줄어들었다 하는 근육이 뼈를 단단히 붙잡고 잡아당겨 주기 때문에, 우리가 팔다리를 <strong>[         ]</strong> 수 있는 거랍니다.</li>
+                        </ul>
+                    </td>
+                </tr>
+            </table>
+        </div>
+    </div>
+
+    <div class="footer-text">
+        💡 힌트를 꼼꼼히 읽었나요? 이제 여러분의 생각 주머니를 열어 실험관찰의 빈칸을 스스로 채워봅시다. 질문이 있다면 언제든 선생님에게 손을 들어주세요! 🙌
+    </div>
+</div>
+
+</body>
+</html>
